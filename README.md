@@ -102,6 +102,7 @@ else:
  print("No frequent sequential patterns found in Party Wear.")
 ```
 ### Output:
+<img width="895" height="603" alt="image" src="https://github.com/user-attachments/assets/3b9d7883-c5bd-4622-863d-f0fd4d055e5d" />
 
 ### Visualization:
 ```python
@@ -130,6 +131,10 @@ visualize_patterns_line(bottom_wear_result, 'Bottom Wear')
 visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
+<img width="1042" height="556" alt="image" src="https://github.com/user-attachments/assets/c1873ae4-bec9-4b99-b8ef-5dfb23230937" />
+<img width="1037" height="577" alt="image" src="https://github.com/user-attachments/assets/2e30a676-c19a-4bea-a5eb-518461e2fc9b" />
+<img width="1035" height="570" alt="image" src="https://github.com/user-attachments/assets/4080b811-0bc7-4988-a82e-f442028c9af9" />
 
 
 ### Result:
+Thus, the GSP (Generalized Sequential Pattern) algorithm was successfully implemented in Python, and the frequent sequential patterns were identified and visualized successfully.
